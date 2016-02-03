@@ -1,5 +1,7 @@
 Welcome to the 8086-Microprocessor-Game-in-Assembly-Language wiki!
 
+Details coming soon ! :dancers: 
+
 #Screenshots
 ##Start Menu
 ![Menu](http://www.rezve.com/project_file/8086/start_menu.png)
